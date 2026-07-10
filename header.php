@@ -10,11 +10,13 @@
 ?><!doctype html>
 <html <?php language_attributes(); ?>>
 <head>
-<meta charset="<?php bloginfo( 'charset' ); ?>" />
+<meta charset="<?php bloginfo("charset"); ?>" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="theme-color" content="#000000" />
-<title><?php echo is_front_page() ? 'Instant WordPress sites — WordSail' : esc_html( wp_get_document_title() ); ?></title>
-<?php if ( is_front_page() ) : ?>
+<title><?php echo is_front_page()
+	? "Instant WordPress sites — WordSail"
+	: esc_html(wp_get_document_title()); ?></title>
+<?php if (is_front_page()): ?>
 <meta name="description" content="Launch a WordPress site in seconds. Free to start — no servers, no setup, no waiting." />
 <?php endif; ?>
 <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -51,7 +53,7 @@
     html { -webkit-text-size-adjust: 100%; }
     body {
         min-height: 100vh;
-        background: var(--ls-paper);
+        background: var(--ls-paper) !important;
         color: var(--ls-ink);
         font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
         font-kerning: normal;
@@ -842,7 +844,7 @@
         <span class="ls-display brand-name">WordSail</span>
     </a>
     <nav class="site-nav">
-        <a href="/login" class="nav-login">Log in</a>
-        <a href="/register" class="btn-ink" data-cta="header">Launch your site</a>
+        <a href="https://app.wordsail.com/login" class="nav-login">Log in</a>
+        <a href="https://app.wordsail.com/register" class="btn-ink" data-cta="header">Launch your site</a>
     </nav>
 </header>
