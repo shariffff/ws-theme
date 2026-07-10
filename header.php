@@ -54,7 +54,7 @@
     body {
         min-height: 100vh;
         background: var(--ls-paper) !important;
-        color: var(--ls-ink);
+        color: var(--ls-ink) !important;
         font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
         font-kerning: normal;
         line-height: 1.5;
